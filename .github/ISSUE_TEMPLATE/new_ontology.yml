@@ -1,0 +1,35 @@
+name: Ontology request
+description: Suggest a new domain ontology or an improvement to an existing one.
+title: "[Ontology]: "
+labels: ["enhancement", "ontology-request"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain or industry
+      placeholder: e.g. Banking - payments, Manufacturing - MES, Pharma - pharmacovigilance
+    validations:
+      required: true
+  - type: textarea
+    id: concepts
+    attributes:
+      label: Key concepts and relationships
+      description: The main business entities and how they relate.
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: Questions it should answer
+      description: Business questions you would ask the knowledge graph.
+  - type: input
+    id: standard
+    attributes:
+      label: Industry standard or source schema (optional)
+      placeholder: e.g. ISO 20022, ACORD, OMOP CDM, a public dataset
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to help build this ontology

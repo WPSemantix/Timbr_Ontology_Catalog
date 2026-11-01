@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    font-family: Raleway, "Segoe UI", Arial, sans-serif;
+    color: #fff;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(130, 36, 227, .55), transparent 45%),
+      radial-gradient(circle at 95% 95%, rgba(26, 132, 123, .45), transparent 40%),
+      linear-gradient(135deg, #12091f 0%, #1e1336 45%, #1e293b 100%);
+    position: relative;
+  }
+  .graph { position: absolute; right: 0; top: 0; width: 620px; height: 640px; opacity: .9; }
+  .content { position: absolute; left: 80px; top: 72px; width: 820px; }
+  .logo { height: 64px; display: block; }
+  h1 { font-size: 72px; font-weight: 800; line-height: 1.02; margin: 54px 0 22px; letter-spacing: -1px; }
+  h1 span { background: linear-gradient(90deg, #e5cdff, #ae7ce2); -webkit-background-clip: text; color: transparent; }
+  p { font-size: 27px; font-weight: 500; line-height: 1.4; color: #d9d3e6; margin: 0 0 40px; }
+  .chips { display: flex; gap: 12px; flex-wrap: nowrap; }
+  .chip { font-size: 19px; font-weight: 700; padding: 9px 18px; white-space: nowrap; border-radius: 999px;
+          background: rgba(255,255,255,.08); border: 1px solid rgba(229,205,255,.35); }
+  .chip.accent { background: #8224e3; border-color: #8224e3; }
+  .url { position: absolute; left: 80px; bottom: 46px; font-size: 20px; color: #a99fbd; font-weight: 500; }
+</style>
+</head>
+<body>
+  <svg class="graph" viewBox="0 0 620 640" xmlns="http://www.w3.org/2000/svg">
+    <g stroke="#e5cdff" stroke-opacity=".35" stroke-width="2" fill="none">
+      <line x1="300" y1="170" x2="460" y2="110"/><line x1="300" y1="170" x2="420" y2="300"/>
+      <line x1="460" y1="110" x2="560" y2="230"/><line x1="420" y1="300" x2="560" y2="230"/>
+      <line x1="420" y1="300" x2="300" y2="420"/><line x1="420" y1="300" x2="520" y2="460"/>
+      <line x1="300" y1="420" x2="400" y2="560"/><line x1="520" y1="460" x2="400" y2="560"/>
+      <line x1="300" y1="170" x2="190" y2="290"/><line x1="190" y1="290" x2="300" y2="420"/>
+      <line x1="560" y1="230" x2="600" y2="380"/><line x1="520" y1="460" x2="600" y2="380"/>
+    </g>
+    <g>
+      <circle cx="420" cy="300" r="26" fill="#8224e3"/>
+      <circle cx="300" cy="170" r="16" fill="#1a847b"/>
+      <circle cx="460" cy="110" r="12" fill="#ae7ce2"/>
+      <circle cx="560" cy="230" r="16" fill="#e5cdff"/>
+      <circle cx="300" cy="420" r="18" fill="#ae7ce2"/>
+      <circle cx="520" cy="460" r="14" fill="#1a847b"/>
+      <circle cx="400" cy="560" r="12" fill="#e5cdff"/>
+      <circle cx="190" cy="290" r="10" fill="#e5cdff"/>
+      <circle cx="600" cy="380" r="10" fill="#8224e3"/>
+    </g>
+  </svg>
+  <div class="content">
+    <img class="logo" src="timbr-logo-dark.png" alt="">
+    <h1>Ontology<br><span>Catalog</span></h1>
+    <p>Ready-to-use SQL ontologies for the governed<br>enterprise context layer for AI</p>
+    <div class="chips">
+      <div class="chip accent">32 ontologies</div>
+      <div class="chip">SQL-native</div>
+      <div class="chip">Knowledge graph</div>
+      <div class="chip">AI-ready</div>
+    </div>
+  </div>
+  <div class="url">github.com/WPSemantix/Timbr_Ontology_Catalogs</div>
+</body>
+</html>

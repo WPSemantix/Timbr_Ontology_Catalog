@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Timbr documentation
+    url: https://docs.timbr.ai/doc/
+    about: Guides and the full Timbr SQL reference.
+  - name: Timbr support
+    url: https://timbr.ai/support/
+    about: Questions about the Timbr platform or your deployment.

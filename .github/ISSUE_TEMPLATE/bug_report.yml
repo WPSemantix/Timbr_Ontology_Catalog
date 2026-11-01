@@ -1,0 +1,72 @@
+name: Bug report
+description: A model's SQL fails, or a concept, property or relationship looks wrong.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a problem with an ontology.
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model
+      description: Which ontology is affected?
+      options:
+        - asset_management_model
+        - automotive_model
+        - clinical_trials_model
+        - crunchbase_model
+        - customer_360_model
+        - customer_service_model
+        - ecommerce_model
+        - energy_grid_model
+        - enterprise_communication_model
+        - fhir_model
+        - fibo_model
+        - film_operations_model
+        - film_rental_model
+        - gene_model
+        - global_financial_data_model
+        - google_analytics_4_model
+        - government_model
+        - higher_education_model
+        - human_resources_model
+        - insurance_model
+        - marketing_campaign_model
+        - media_communications_model
+        - media_entertainment_model
+        - patient_journey_model
+        - project_service_automation_model
+        - retail_operations_model
+        - social_network_model
+        - supply_chain_model
+        - telecommunications_model
+        - tpc_benchmark_model
+        - utilities_management_model
+        - vehicle_accidents_model
+        - Repository-wide / documentation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: sql
+    attributes:
+      label: SQL statement and error
+      description: The statement that failed and the error message, if any.
+      render: sql
+  - type: input
+    id: timbr_version
+    attributes:
+      label: Timbr version
+      placeholder: e.g. 3.x
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Datasource type, screenshots, anything else that helps.

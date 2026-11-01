@@ -1,0 +1,23 @@
+# Normalize line endings: text files are stored with LF in the repository
+# and checked out with your platform's native line endings.
+* text=auto
+
+# Source and docs
+*.sql  text
+*.md   text
+*.html text
+*.yml  text
+*.yaml text
+*.svg  text
+
+# Binary assets
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+
+# Let GitHub's language stats count the ontologies as SQL
+*.sql linguist-language=SQL
+.github/assets/** linguist-documentation
